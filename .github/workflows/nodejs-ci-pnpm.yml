@@ -17,4 +17,5 @@ jobs:
     name: Node CI
     uses: book000/templates/.github/workflows/reusable-nodejs-ci-pnpm.yml@master
     with:
+      # textlint のルール類と prh は .textlintrc 経由で使われ、depcheck が未使用と誤検知するため無効化している。
       disabled-jobs: "depcheck"
