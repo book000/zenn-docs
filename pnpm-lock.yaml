@@ -247,8 +247,8 @@ importers:
         specifier: 1.1.0
         version: 1.1.0
       textlint-rule-preset-ja-spacing:
-        specifier: 3.0.4
-        version: 3.0.4
+        specifier: 3.1.0
+        version: 3.1.0
       textlint-rule-preset-ja-technical-writing:
         specifier: 12.1.0
         version: 12.1.0(supports-color@10.2.2)
@@ -2565,8 +2565,8 @@ packages:
   textlint-rule-preset-ai-writing@1.1.0:
     resolution: {integrity: sha512-bZEIdShA7RI0U1PkTA5K8PkDsh7LGs24nLQpnKgkfvcGfXEXZNRNGfS/b3oZQd4A4xydNCMKgk5M1+JKDKWFCQ==}
 
-  textlint-rule-preset-ja-spacing@3.0.4:
-    resolution: {integrity: sha512-cd4R4gfIntQBH25F0yDd0W8T5FTHaHWOqV9Wt+5lsMG0je74KlcAJjUgbQrmJJxVWZXMpV4A0Y7C1IUQlwIyTQ==}
+  textlint-rule-preset-ja-spacing@3.1.0:
+    resolution: {integrity: sha512-PKF9K0fWoOZgx9CY7kl3fEXPltIKHnn03Tf+B5vGXxHy3JdvyEMlwp1AQyug1lzZ2L7+wdhVB1OqQuzzae7nug==}
 
   textlint-rule-preset-ja-technical-writing@12.1.0:
     resolution: {integrity: sha512-YeQZV8Iv7TEplW6HAPDBqJ10FKtZy2fphd3nhobFvOpj/HYMTccGbBMoDP4+SQEuF+L9VLRjnR7frxH5dK9BdQ==}
@@ -5879,7 +5879,7 @@ snapshots:
       '@textlint/regexp-string-matcher': 2.0.4
       textlint-util-to-string: 3.3.6
 
-  textlint-rule-preset-ja-spacing@3.0.4:
+  textlint-rule-preset-ja-spacing@3.1.0:
     dependencies:
       textlint-rule-ja-nakaguro-or-halfwidth-space-between-katakana: 3.1.0
       textlint-rule-ja-no-space-around-parentheses: 3.1.0
