@@ -259,8 +259,8 @@ importers:
         specifier: 6.1.1
         version: 6.1.1
       zenn-cli:
-        specifier: 0.5.19
-        version: 0.5.19(supports-color@10.2.2)
+        specifier: 0.5.20
+        version: 0.5.20(supports-color@10.2.2)
 
 packages:
 
@@ -2812,13 +2812,13 @@ packages:
     resolution: {integrity: sha512-LKYU1iAXJXUgAXn9URjiu+MWhyUXHsvfp7mcuYm9dSUKK0/CjtrUwFAxD82/mCWbtLsGjFIad0wIsod4zrTAEQ==}
     engines: {node: '>=0.4'}
 
-  zenn-cli@0.5.19:
-    resolution: {integrity: sha512-YmkAcYtPf2cYPK/bgfurddXxvtX7uQgt0MN66z+y8yxWQGNcJ12KRRgXxvJkGhtIzYTCbu7sCM9yhoKT9nU4ug==}
+  zenn-cli@0.5.20:
+    resolution: {integrity: sha512-YW26KLI302r2Zs5WS9id5hENJJKi0mu0cLblPKcrQRvK6SlhurpH7Ogdd0cu3oMmxYoOaoIVGJ2s0ZwlMvDsmw==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
-  zenn-markdown-html@0.5.19:
-    resolution: {integrity: sha512-2e8dFWfn2T9v3+2+Ly0ilf/qD+ZnSQs8ET6RdcBCS+zuwfMubIO2ELAY2zyg+I/98Gi7ZaqJT9czrv1rR0RAKw==}
+  zenn-markdown-html@0.5.20:
+    resolution: {integrity: sha512-9bcN7WTaoWL404+xPb5vHT/beatgUbZS5T1UFUUvZRLbev/J/DHtw4m4+S8AZv8pGfGu6yGeaUHdzuS3ZHhKvg==}
     engines: {node: '>=22.12.0'}
 
   zlibjs@0.2.0:
@@ -6294,7 +6294,7 @@ snapshots:
 
   xtend@4.0.2: {}
 
-  zenn-cli@0.5.19(supports-color@10.2.2):
+  zenn-cli@0.5.20(supports-color@10.2.2):
     dependencies:
       '@ai-sdk/amazon-bedrock': 5.0.161(zod@4.6.7)
       '@ai-sdk/anthropic': 4.0.120(zod@4.6.7)
@@ -6324,7 +6324,7 @@ snapshots:
       open: 11.0.4
       package-manager-detector: 1.10.0
       ws: 8.23.2
-      zenn-markdown-html: 0.5.19
+      zenn-markdown-html: 0.5.20
       zod: 4.6.7
     transitivePeerDependencies:
       - '@types/markdown-it'
@@ -6332,7 +6332,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  zenn-markdown-html@0.5.19:
+  zenn-markdown-html@0.5.20:
     dependencies:
       cheerio: 1.2.0
       markdown-it: 15.0.3
